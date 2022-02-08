@@ -3,6 +3,7 @@
 ## Installation
 - [Installation and upgrade](Installation)
 - [Domesday Duplicator](Domesday-Duplicator)
+- [CX Cards CXADC](CXADC)
 - [Release highlights](Release-Highlights)
 
 ## Usage
