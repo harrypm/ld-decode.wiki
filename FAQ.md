@@ -10,21 +10,24 @@ Q: Is this the best way to preserve analogue media?
 
 A: While keeping originals is always recommended, the RF capture process involves captureing an exact copy of the **orignal signal content** now you need one capture device per signal so while its simple you may depending on investment of setup, need to do multible captures for example VHS with HIFI video is one signal output and the HIFI audio is anouther, this is less of an issue for one signal formats like Video8/HI8 ware there is one signal RF signal point of capture containing all information.
 
-Q: Why is this so much better than a 10k conventional setup?
+Q: What are the costs compared to for example an 300-10k conventinal setup.
 
-A: It costs under 60USD or under 500USD depending on your level of setup you wish to invest in and or how much exsisting equipment you own however the final ‘’visual’’ quality is up to how you decide to handle and master it, if you can get an decent RF capture out of your deck then it works, the process cuts out the costs of aging and infalted dedicated hardware in exchange for finer control and archvial capture.
+A: It costs under 60-600USD depending on your level of setup you wish to invest in CX Cards are 20-35USD per card and basic tools/cabling is under 50USD depending on how low you need to go but 2 fully assembled DdD units can cost around 300USD each or more with current DE0-Nano inflation/avaliablity issues in 2022.
+
+As always storage costs are reltive to the amount of media so 0.5-1GB per minute of perminent capture space needs to be calculated but 90min tapes FLAC compressed should fit on an 100GB M-Disk for example.
 
 Q: Is RF capture like normal video capture?
 
-A: No it's a little more advanced & simple, as your copying the whole signal as its playing there is less worrys if there is tape shedding or handling damage
-
-as its not a video file your not stuck with an fixed quality level or fixed processing just the potential of the media format its self and magnetic condition.
+A: No it's a little more advanced & simple, as your copying the whole signal as its playing there is less worrys if there is tape shedding or handling damage data genaration is at a fixed rate based off your sampling level (full calculations for every mode will be in the wiki soon) you only have to make shure the VCR can track the signal properly thats it.
 
 Once you have made an capture setup and your workflow is in order its as simple as connect to signal, run command capture signal, run command decode signal, run command export video, simple as copy paste edit command per tape.
 
-Q: Is VHS-Decode better than a Time Base Corrector in an AG-1980P for example?
+Q: Does VHS-Decode produce a better picture than a Time Base Corrector in an AG-1980P for example?
 
-A: It does everything broadcast TBCs can do and more down to frame or even RF sample-level control as its non-real-time after the fact processing every single frame could be decoded differently if desired the best example of this is the --recheck_phase command witch on each frame makes sure the colour is correctly processed in simple terms with a small hit to processing speed.
+A: It does everything broadcast TBCs can do and more down to frame or even RF sample-level control as its non-real-time after the fact processing every single frame could be decoded differently if absolutly needed the best example of this is the --recheck_phase command witch on each frame makes sure the colour is correctly processed in simple terms with a small hit to processing speed.
+
+As its not just a baked as is video file your not stuck with an fixed quality level or fixed processing just the potential of the media format its self and magnetic condition you can re-decode until perfectly ajusted.
+
 
 Q: Do I need a normal capture card or a conventional setup at all?
 
@@ -44,7 +47,9 @@ A: If the signal portion is intact and or correctly recorded, VBI area data is  
 
 Q: Why does decode only run at 2-3fps on X86 hardware and 5-7fps on an M1 Max
 
-A: CPU Speed & Cache are the main bias in terms of compute to processing speed this means today the more intergrated systems like the M1 Max cost a lot but  but the software is no where near-complete nor extremely optimised however this does not stop you from running multible decodes and seprate points on high core systems for the small extra post handling trade off.
+A: CPU Speed & Cache are the main bias in terms of compute to processing speed this means today the more intergrated systems like the M1 Max, cost a lot but gain a lot but its worth keeping in mind the software is no where near-complete nor extremely optimised.
+
+However this does not stop you from running multible decodes and seprate points on the RF capture on high core systems for the small extra post handling trade off.
 
 Q: Why is my expensive JVC Prosumer Deck so low SNR?
 
