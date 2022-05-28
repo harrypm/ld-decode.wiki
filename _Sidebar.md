@@ -7,14 +7,14 @@
 - [Release highlights](Release-Highlights)
 
 ## Usage
-- [Basic usage](Basic-usage-of-ld-decode)
+- [Basic Usage](Basic-usage-of-ld-decode)
+- [Command List] (Command-List)
 - [ld-analyse guide](ld-analyse-User-Guide)
 - [ld-decode tools](ld-decode-tools)
 - [ld-decode utilities](ld-decode-utilities)
-- [PAL decode guide](Creating-video-from-PAL-decodes)
-- [NTSC decode guide](Creating-video-from-NTSC-decodes)
+- [PAL decode guide](Creating-video-from-PAL)
 - [Working with multiple discs](Working-with-multiple-discs)
-- [Working with subtitles](Working-with-subtitles)
+- [Working with subtitles](https://github.com/oyvindln/vhs-decode/wiki/VITC-&-Subtitles)
 
 ## Technical
 - [JSON metadata](JSON-metadata-format)
