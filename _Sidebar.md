@@ -30,6 +30,7 @@
 
 - [Ware To Download & Contribute Test Samples?](https://drive.google.com/drive/folders/1lzQWdFFfVclEQUDbuwngro0MCusOgPM6?usp=sharing)
 - [Vapoursynth Median Stacking Guide](TBC-median-stacking-guide)
+- [Legacy IRC #domesday86](https://web.libera.chat/)
 
 ## Support
 
