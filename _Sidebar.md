@@ -1,14 +1,15 @@
 - [Home](Home)
 
 ## Installation
-- [Installation and upgrade](Installation)
+- [Quick Setup Guide](Quick Setup Guide)
+- [Software Installation and upgrade](Installation)
 - [Domesday Duplicator](Domesday-Duplicator)
-- [CX Cards CXADC](CXADC)
-- [Release highlights](Release-Highlights)
+- [CX Cards CXADC](https://github.com/happycube/cxadc-linux3/wiki)
+
 
 ## Usage
 - [Basic Usage](Basic-usage-of-ld-decode)
-- [Command List] (Command-List)
+- [Command List](Command-List)
 - [ld-analyse guide](ld-analyse-User-Guide)
 - [ld-decode tools](ld-decode-tools)
 - [ld-decode utilities](ld-decode-utilities)
@@ -18,7 +19,7 @@
 
 ## Technical
 - [JSON metadata](JSON-metadata-format)
-- [File formats](File-formats)
+- [File & Data Formats](File-&-Data-Formats)
 - [ld-decode Filter tuning](ld-decode-Filter-tuning-parameters)
 - [ld-decode Framing](ld-decode-Framing-(technical-notes))
 
