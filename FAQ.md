@@ -27,9 +27,9 @@ As always storage costs are relative to the amount of media so 0.5-1GB per minut
 
 ## Q: Is RF capture like normal video capture?
 
-A: No it's a little more advanced & simple, as your copying the whole signal as its playing there is fewer worries if there is tape shedding or handling damage data generation is at a fixed rate based on your sampling rate (full calculations for every mode will be in the wiki soon) you only have to make sure the VCR can track the signal properly that's it.
+A: No it's a little more advanced & simple, as your copying the whole signal stored as its being played back there is fewer worries if there is tape shedding or handling damage as if the data was fine on one run its stichable in post-editing.
 
-Once you have made a capture setup and your workflow is in the order it's as simple as connecting to a signal, capturing a signal, 1 command decode, 1 command export video, simple as copy-paste edit command per tape.
+Once you have made a capture setup and your workflow is in the order it's as simple as connecting to a signal, capturing a signal, 1 command decode, use ld-analyse, 1 command export video, simple as copy-paste edit command per tape.
 
 ## Q: Does VHS-Decode produce a better picture than an AG-1980P/FS-200 with TBC on for example?
 
@@ -41,13 +41,25 @@ As it's not just a baked as is a video file you're not stuck with a fixed qualit
 
 A: Essentially you dont even need a monitor for your VCR, with just a CX card can give you a full-frame live output of the composite signal, but practically if you can get your hands on a Sony PVM (or JVC's) it will make your life easier to check for VBI data and alignment and tape stability and servicing ease.
 
-## Q: I have issues with RF captures with my normal capture hardware and monitor connected?
-
-A: It's pulling too much signal, either add a capacitor 10uf to 100uf 16v in-line with your RF tap point is common practice or just disconnect all but the RF capture hardware.
-
 ## Q: I have hard white lines in my decodes what are these?
 
-A: Loss of tracking but more common lack of signal data in samples you may need to check your grounding or add a capacitor and or adjust your VCR's tracking head cleaning is advised as well.
+This could be sevral things:
+
+01. Loss of Tracking
+
+Solution: Visually adjust tracking and re-capture.
+
+02. Weak RF Signal Output
+
+Solution: Try increase gain or an 10-100uf 16v electroltic or polymmoer capasitor to the RF tap point.
+
+03. Hard Dropouts
+
+Solution: Tape can have magnetic loss, shedding or cloged heads if the latter then cleaning is all you can do alongside stiching captures and or stacking them after the fact.
+
+## Q: I have issues with RF captures with an monitor connected?
+
+A: It's pulling too much signal, either add a capacitor 10uf to 100uf 16v in-line with your RF tap point is common practice or just disconnect all but the RF capture hardware.
 
 ## Q: What about VITC Timecode and Subtitles/Teletext data?
 
@@ -55,7 +67,7 @@ A: If the signal portion is intact and or correctly recorded, VBI area data is  
 
 ## Q: Why does decode only run at 2-3fps on X86 hardware and 5-7fps on an M1 Max
 
-A: CPU Speed & Cache are the main bias in terms of computing to processing speed this means today the more integrated systems like the M1 Max, cost a lot but gain a lot but it's worth keeping in mind the software is nowhere near-complete nor extremely optimised.
+A: CPU & Cache speed are the main bias in terms of computing to processing speed this means today the more highly integrated systems like Apple's M1 Max, cost a lot but gain a lot but it's worth keeping in mind the software is nowhere near-complete nor extremely optimised.
 
 However, this does not stop you from running multiple decodes and separate points on the RF capture on high core systems for the small extra post handling trade-off.
 

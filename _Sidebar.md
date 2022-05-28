@@ -14,7 +14,6 @@
 - [CX Cards CXADC](https://github.com/happycube/cxadc-linux3/wiki)
 - [Basic Tools Guide](Harrys-Basic-Tools-Guide-Tape-Decode-Edition)
 
-
 ## Usage
 
 - [Basic Usage](Basic-usage-of-vhs-decode)
