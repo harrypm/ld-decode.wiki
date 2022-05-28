@@ -1,14 +1,14 @@
 ## Read the Readme
 
-This may sound all to common but basic full setup of the software side is all on the readme's and related documents it does not take more then an hour to read them all and install them all.
+This may sound all too common but the basic full setup of the software side is all on the readme's and related documents it does not take more than an hour to read them all and install them all.
 
-Debien/Mint/Ubuntu all work just fine
+For the non-linux users, I'm now pushing the use of [Mint](https://linuxmint.com/download.php) witch from a usability and documentation perspective is the same as Ubuntu with better stability and windows switchover ease but if you have an DdD you don't need to care about Linux past WSL2 and 3-4 commands.
 
 # Quick Capture & Process Basics
 
 ## DomesDayDuplicator or DdD
 
-GUI is simple for the DdD it tells you how long it runs just make sure its in 10-bit packed mode.
+GUI is simple for the DdD it tells you how long it runs just to make sure it's in 10-bit packed mode.
 
 [Linux Application](https://github.com/simoninns/DomesdayDuplicator)
 
@@ -16,7 +16,7 @@ GUI is simple for the DdD it tells you how long it runs just make sure its in 10
 
 ## CXADC Requires Linux Install (Stock 28mhz Mode)
 
-Run though the readme and install all everything.
+Run through the readme and install all everything.
 
 `timeout 10s cat /dev/cxadc0 |pv > output.raw`
 
@@ -29,7 +29,7 @@ Compress Capture Down (replace <capturename> with name of choise)
 Stock install location in Windows File Explorer:
 `\\wsl$\Ubuntu-20.04\home\your user name here\vhs-decode`
 
-Move data into directory or capture into directory
+Move data into directory or capture into the directory
 
 Open your WSL2 terminal example Ubuntu 20.04
 
@@ -61,15 +61,15 @@ YourTapeName.mkv
 
 ## Reference Diagrams
 
-Note open image in anouther tab or download it to view full scale incase viewing issues.
+Note open image in another tab or download it to view full scale in case of viewing issues.
 
 ![](https://github.com/oyvindln/vhs-decode/wiki/assets/images/graphics/VHS-Decode-Diagram-Set-Basics-2022.05.19.png)
 
 ## Fine Adjustments
 
-With VCR's assuming no major issues you have 2 main controls physical tape guides and digital tracking IC the tracking is normally manipulatable via knob on a pro deck and channel up/down on prosumer deck front's, or via remote if you have the remote, however if its physical guides not aligned you will need to ajust them untill the tape plays within spec.
+With VCR's assuming no major issues you have 2 main controls physical tape guides and digital tracking IC the tracking is normally manipulatable via knob on a pro deck and channel up/down on prosumer deck front's, or via remote if you have the remote, however, if its physical guides not aligned you will need to ajust them untill the tape plays within spec.
 
-An CRT is generally recommended as you can view tapes directly without any need for an time base corrector or digital processing however this is a manual observation method and consumer CRT's that are not manually calibrated, mostly cropped edges/bottom head switch area of the video so Sony/JVC PVM/BVM style monitors with there horizontal/vertical shift and under scan modes are preferable.
+An CRT is generally recommended as you can view tapes directly without any need for any digital processing/stabilisation however this is a manual observation method and consumer CRTs that are not manually calibrated, mostly cropped edges/bottom head switch area of the video so Sony/JVC PVM/BVM style monitors with there horizontal/vertical shift and underscan modes are preferable.
 
 ## Reference Captures
 
@@ -79,7 +79,7 @@ Having a conventual capture for reference is very useful to understand the state
 
 When the term ''tap point'' is used think RF output connection, an cable soldered at a test point or signal path point using cable like RG178 or RG316 to an BNC or SMA connector, or simply an BNC hook probe.
 
-Middle wire is signal and the outer wrapping wire is ground coax is much loved as it provides basic RF shielding.
+The middle wire is signal and the outer wrapping wire is ground coax is much loved as it provides basic RF shielding.
 
 ## RF Tap points
 
