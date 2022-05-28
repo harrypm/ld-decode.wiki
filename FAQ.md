@@ -2,19 +2,24 @@ Frequently Asked Questions & Answers
 
 ## Q: How do I get started what do I need?
 
-A: An RF capture device with enough bandwidth such as a CX Card or DdD if you have access to 14-20mhz constant sample output Ossiliscopes that also works
+A: Here's the checklist
 
-The obvious VCR / Tapes / 1GB for every min of expected capture time of free storage space.
+00. A Capture Solution
+01. VCR & Tapes (And its service manual if not visually clear test points)
+02. BNC with 50Ohm Cable (Bulkhead, Pigtails to solder or clamp to signal & ground points)
+03. Storage at least 1GB for every min of expected capture time.s
+04. Optinally an CRT with underscan or H/V delay (Brodcast PVM or better Trinitrons etc)
+05. Basic Tools, and an modifyed flat head screwdriver tip for tape guide ajustment.
 
-## Q: Why does the colour look weird in ld-analyse? 
+## Q: Why does the colour look weird in ld-analyse?
 
-It's a work in progress as currently, it combines the signal to the same effect as SOX commands so it **experimental** 
+It's a work in progress as currently, it combines the signal to the same effect as SOX commands so consier it **experimental** but good enough for the checking tool it is.
 
 ## Q: Is this the best way to preserve analogue media?
 
 A: While keeping originals is always recommended, the RF capture process involves capturing an exact copy of the **original signal content** now you need one capture device per signal so while it's simple you may depending on the investment of setup, need to do multiple captures, for example, VHS with HIFI video is one signal output and the HIFI audio is another, this is less of an issue for one signal formats like Video8/HI8 ware there is one signal RF signal point of capture containing all information.
 
-## Q: What are the costs compared to for example a 300-10k conventional setup.
+## Q: What are the costs compared to for example a 300-10k conventional setup?
 
 A: It costs under 60-600USD depending on your level of setup you wish to invest in CX Cards are 20-35USD per card and basic tools/cabling is under 50USD depending on how low you need to go but 2 fully assembled DdD units can cost around 300USD each or more with current DE0-Nano inflation/availability issues in 2022.
 
@@ -26,12 +31,11 @@ A: No it's a little more advanced & simple, as your copying the whole signal as 
 
 Once you have made a capture setup and your workflow is in the order it's as simple as connecting to a signal, capturing a signal, 1 command decode, 1 command export video, simple as copy-paste edit command per tape.
 
-## Q: Does VHS-Decode produce a better picture than a normal AG-1980P with TBC on for example?
+## Q: Does VHS-Decode produce a better picture than an AG-1980P/FS-200 with TBC on for example?
 
-A: It does everything broadcast TBCs can do and more down to frame or even RF sample-level control as its non-real-time after the fact processing every single frame could be decoded differently if absolutely needed the best example of this is the --recheck_phase command witch on each frame makes sure the colour is correctly processed in simple terms with a small hit to processing speed.
+A: It does everything broadcast TBCs can do and more down to frame or even RF sample-level control as its non-real-time after the fact processing every single frame could be decoded differently if absolutely needed the best example of this is the `--recheck_phase` command witch on each frame makes sure the colour is correctly processed in simple terms with a small hit to processing speed.
 
 As it's not just a baked as is a video file you're not stuck with a fixed quality level or fixed processing just the potential of the media format its self and magnetic condition you can re-decode until perfectly adjusted.
-
 
 ## Q: Do I need a normal capture card or a conventional setup at all?
 
@@ -57,4 +61,4 @@ However, this does not stop you from running multiple decodes and separate point
 
 ## Q: Why is my expensive JVC Prosumer Deck so low SNR?
 
-A: This is an interesting thing that needs more per model documentation JVC decks generally seem to have weaker RF output compared to Panasonic/Samsung decks.
+A: This is an interesting thing that needs more per model documentation JVC decks generally seem to have weaker raw RF output compared to Panasonic/Samsung decks.

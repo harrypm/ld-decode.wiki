@@ -17,13 +17,13 @@
 - [ld-analyse guide](ld-analyse-User-Guide)
 - [ld-decode tools](ld-decode-tools)
 - [ld-decode utilities](ld-decode-utilities)
-- [Working with subtitles](https://github.com/oyvindln/vhs-decode/wiki/VITC-&-Subtitles)
+- [Working with subtitles](VITC-&-Subtitles)
 
 ## Technical
 
+- [Technical Standards Data]()
 - [JSON metadata](JSON-metadata-format)
 - [File & Data Formats](File-&-Data-Formats)
-- [VHS-Decode Filter Tuning](ld-decode-Filter-tuning-parameters)
 - [ld-decode Framing](ld-decode-Framing-(technical-notes))
 
 ## Misc
