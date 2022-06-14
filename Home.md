@@ -5,7 +5,9 @@
 This is the VHS-Decode Wiki maintained primarily by [harrypm](https://github.com/harrypm) (harry@opcomedia.com),
 Inside this wiki and its pages, you will find technical guidance and notations for getting a signal out of VCRs, capturing original modulated RF signals off of tapes, and processing them into video.
 
-[Composite Decode](CBVS-Composite-Decode), [LaserDisk](https://github.com/happycube/ld-decode) and even [CD Decode](https://github.com/happycube/cd-decode) are also a thing to note!
+Thanks to the developmental crossover CVBS or [Composite Decode](CBVS-Composite-Decode) exists.
+
+[LaserDisk](https://github.com/happycube/ld-decode) and [CD Decode](https://github.com/happycube/cd-decode) are also a thing!
 
 ## Concept of VHS-Decode
 
