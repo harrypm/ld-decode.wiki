@@ -17,7 +17,7 @@ Originally developed for LD-Decode the .tbc format contains the full 4fsc (4x th
 
 525x910 NTSC (14318181 hz)
 
-[Composite Decode](CBVS-Composite-Decode) [LaserDisk](https://github.com/happycube/ld-decode) and [CD Decode](https://github.com/happycube/cd-decode) are also a thing!
+[Composite Decode](CBVS-Composite-Decode), [LaserDisk](https://github.com/happycube/ld-decode) and even [CD Decode](https://github.com/happycube/cd-decode) are also a thing to note!
 
 # Current capture chains today look like the following:
 
