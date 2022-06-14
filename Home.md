@@ -13,7 +13,7 @@ This solution currently offers a simple and affordable way to create a 1:1 copy 
 
 # [The TBC Format](https://github.com/harrypm/vhs-decode/wiki/File-&-Data-Formats#the-tbc-format)
 
-Originally developed for LD-Decode the .tbc format contains the full 4fsc (4x the sampling of RF signal) signal frame this can be later converted into standard video formats such as V210 or FFV1 for further use or standard archival.
+Originally developed for LD-Decode the .tbc format contains the full 4fsc (4x the sampling of RF signal) signal frame this can be played with ld-analyse or GNU radio even, and easily encoded into standard video formats such as FFV1 for further use or standard archival.
 
 1135x625 PAL (17727262 hz)
 
@@ -23,11 +23,11 @@ Originally developed for LD-Decode the .tbc format contains the full 4fsc (4x th
 
 ## The Hardware Chain
 
-VCR/VTR Device -> RAW Signals -> Video/HiFi RF Test Point Taps -> RF Capture Hardware -> 8-bit or 16-bit Samples -> RF Data File -> Software Chain.
+VCR/VTR Device -> Video/HiFi RAW RF Test Points -> RF Capture Hardware -> 8-bit or 16-bit Samples -> RF Data File -> Software Chain.
 
 ## The Software Chain
 
-Video RF Data File -> FLAC Compression (Archive) -> Demodulation & Time Base Correction -> Dropout Correction -> Metadata Export -> Video Generation -> De-interlacing Yes/No? -> 10-bit 4:2:2 FFV1 100-130mbps digital video file.
+Video RF Data File -> FLAC Compression (Archive) -> Demodulation & Time Base Correction -> TBC File -> Dropout Correction -> Metadata Export -> Video Generation -> De-interlacing Yes/No? -> 10-bit 4:2:2 FFV1 100-130mbps digital video file.
 
 Audio RF Data File -> GNU Radio -> Demodulation -> Standard 16bit 192khz uncompressed WAV audio file.
 
@@ -35,4 +35,4 @@ Audio RF Data File -> GNU Radio -> Demodulation -> Standard 16bit 192khz uncompr
 
 This project currently relies on the integrated control & signal tracking chips on VCRs that tracks the signal correctly for demodulation, however for well-tracked tapes, VHS-Decode's Time Base Corrector far surpasses prosumer level VCR decks such as an AG-1980P/NV-HS950.
 
-In the future It would be ideal to capture all head drum signals with a custom amp/capture board for now however you can capture the 2 extra signals "Video Tracking Envelope" and "Head Switching Signal" for R&D and future use.
+In the future, It would be ideal to capture all head drum signals with a custom amp/capture board and then do full tracking and demodulation in software, but for now, refining an already tried and working system is the clear priority.
