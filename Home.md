@@ -11,15 +11,17 @@ Thanks to the developmental crossover CVBS or [Composite Decode](CBVS-Composite-
 
 ## Concept of VHS-Decode
 
-This solution currently offers a simple and affordable way to create a 1:1 copy of the tracked analogue signal on tape mediums allowing complete "after the fact" broadcast level processing & manipulation with integrated full-frame software-based Time Base Correction.
+VHS-Decode is an affordable and relatively simple way to create a real 1:1 copy of analogue tape mediums allowing complete "after the fact" broadcast level processing & manipulation with integrated full-frame software-based Time Base Correction, due to the original signal being captured in your tape be decoded today and as this project evolves so can the quality and recovery potential of your media that's been preserved today there is no re-capturing VHS-decode has taken the biggest issue out of the archival process the need for real-time processing.
 
 # [The TBC Format](https://github.com/harrypm/vhs-decode/wiki/File-&-Data-Formats#the-tbc-format)
 
-Originally developed for LD-Decode the .tbc format contains the full 4fsc (4x the sampling of RF signal) signal frame this can be played with ld-analyse or GNU radio even, and easily encoded into standard video formats such as FFV1 for further use or standard archival.
+Originally developed for LD-Decode the .tbc format contains the full 4fsc (4x the sampling of source RF signal) this can be played with ld-analyse or GNU radio even, and easily encoded into standard video formats such as FFV1 for further use or standard archival.
 
-1135x625 PAL (17727262 hz)
+As the media is decoded to the 4fsc composite standard the resolution potential including the non-visible area is fully available.
 
-525x910 NTSC (14318181 hz)
+1135x625 For PAL (17727262 hz)
+
+525x910 For NTSC (14318181 hz)
 
 # Current capture chains today look like the following:
 
