@@ -24,7 +24,11 @@
 - [ld-decode Tools](ld-decode-tools)
 - [ld-decode Utilities](ld-decode-utilities)
 - [Working with Subtitles](VITC-&-Subtitles)
+
+## Secondary Tools and Information
+
 - [.TBC to Composite](TBC-To-Analouge)
+- [Composite Decode](CBVS-Composite-Decode)
 
 ## Technical
 
