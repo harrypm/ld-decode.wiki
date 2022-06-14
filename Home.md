@@ -5,6 +5,8 @@
 This is the VHS-Decode Wiki maintained primarily by [harrypm](https://github.com/harrypm) (harry@opcomedia.com),
 Inside this wiki and its pages, you will find technical guidance and notations for getting a signal out of VCRs, capturing original modulated RF signals off of tapes, and processing them into video.
 
+[Composite Decode](CBVS-Composite-Decode), [LaserDisk](https://github.com/happycube/ld-decode) and even [CD Decode](https://github.com/happycube/cd-decode) are also a thing to note!
+
 ## Concept of VHS-Decode
 
 This solution currently offers a simple and affordable way to create a 1:1 copy of the tracked analogue signal on tape mediums allowing complete "after the fact" broadcast level processing & manipulation with integrated full-frame software-based Time Base Correction.
@@ -16,8 +18,6 @@ Originally developed for LD-Decode the .tbc format contains the full 4fsc (4x th
 1135x625 PAL (17727262 hz)
 
 525x910 NTSC (14318181 hz)
-
-[Composite Decode](CBVS-Composite-Decode), [LaserDisk](https://github.com/happycube/ld-decode) and even [CD Decode](https://github.com/happycube/cd-decode) are also a thing to note!
 
 # Current capture chains today look like the following:
 
