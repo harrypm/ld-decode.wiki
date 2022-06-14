@@ -9,7 +9,7 @@ Inside this wiki and its pages, you will find technical guidance and notations f
 
 This solution currently offers a simple and affordable way to create a 1:1 copy of the tracked analogue signal on tape mediums allowing complete "after the fact" broadcast level processing & manipulation with integrated full-frame software-based Time Base Correction.
 
-# The TBC Intermediate Format
+# [The TBC Format](https://github.com/harrypm/vhs-decode/wiki/File-&-Data-Formats#the-tbc-format)
 
 Originally developed for LD-Decode the .tbc format contains the full 4fsc (4x the sampling of RF signal) signal frame this can be later converted into standard video formats such as V210 or FFV1 for further use or standard archival.
 
@@ -33,6 +33,6 @@ Audio RF Data File -> GNU Radio -> Demodulation -> Standard 16bit 192khz uncompr
 
 ## Current State & Future
 
-This project currently relies on the integrated control & signal tracking chip's on VCRS that tracks the signal correctly for demodulation, however for well-tracked tapes, VHS-Decode's Time Base Corrector far surpasses prosumer level VCR decks such as an AG-1980P/NV-HS950.
+This project currently relies on the integrated control & signal tracking chips on VCRs that tracks the signal correctly for demodulation, however for well-tracked tapes, VHS-Decode's Time Base Corrector far surpasses prosumer level VCR decks such as an AG-1980P/NV-HS950.
 
 In the future It would be ideal to capture all head drum signals with a custom amp/capture board for now however you can capture the 2 extra signals "Video Tracking Envelope" and "Head Switching Signal" for R&D and future use.
