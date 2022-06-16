@@ -17,7 +17,7 @@ Since the original signal is being captured your tape can be preserved today wit
 
 # [The TBC Format](https://github.com/harrypm/vhs-decode/wiki/File-&-Data-Formats#the-tbc-format)
 
-Originally developed for LD-Decode the .tbc format contains the full 4fsc (4x the sampling of source RF signal) this can be played with ld-analyse or GNU radio even, and easily encoded into standard video formats such as FFV1 for further use or standard archival.
+Originally developed for LD-Decode the .tbc format contains the full 4fsc (4x the sampling of source RF signal) video signal in digital component (In 16-bit greyscale values) chroma and luma are separated for tape decoding to allow more post decoding control, these files can be played with ld-analyse or GNU radio even, and easily encoded into standard video formats such as FFV1 for further use or standard archival.
 
 As the media is decoded to the 4fsc composite standard the resolution potential including the non-visible area is fully available.
 
