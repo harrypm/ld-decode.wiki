@@ -29,7 +29,7 @@ As the media is decoded to the 4fsc composite standard the resolution potential 
 
 ## The Hardware Chain
 
-VCR/VTR Device -> Video/HiFi RAW RF Test Points -> RF Capture Hardware -> 8-bit or 16-bit Samples -> RF Data File -> Software Chain.
+VCR/VTR Device -> Video/HiFi RAW RF Test Points -> Possibbly an 10-100uf Capasitor -> RF Capture Hardware -> 8-bit or 16-bit Samples -> RF Data File -> Software Chain.
 
 ## The Software Chain
 
