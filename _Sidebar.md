@@ -4,12 +4,14 @@
 
 - [Frequently Asked Questions](FAQ)
 - [VCR Reports](VCR-reports)
+- [Diagram Breakdown](Diagram-Visuals)
 
 ## Installation
 
 - [Quick Setup Guide](Quick-Setup-Guide)
 - [WSL2 Setup Guide](WSL2-Setup)
 - [Finding RF Locations](RF-Tapping)
+- [Known RF Locations on VCRs](004-The-Tap-List)
 - [Software Installation](https://github.com/oyvindln/vhs-decode#readme)
 - [Domesday Duplicator](Domesday-Duplicator)
 - [CX Cards CXADC](https://github.com/happycube/cxadc-linux3/wiki)
@@ -20,15 +22,10 @@
 - [Basic Usage](Basic-usage-of-vhs-decode)
 - [Command List](Command-List)
 - [ld-analyse Guide](ld-analyse-User-Guide)
-- [Audio Processing](Audio-Capture-Information)
+- [Audio?](003-Audio)
 - [ld-decode Tools](ld-decode-tools)
 - [ld-decode Utilities](ld-decode-utilities)
-- [Working with Subtitles](VITC-&-Subtitles)
-
-## Secondary Tools and Information
-
-- [.TBC to Composite](TBC-To-Analouge)
-- [Composite Decode](CBVS-Composite-Decode)
+- [Working with Timecode & Subtitles](VITC-&-Subtitles)
 
 ## Technical
 
