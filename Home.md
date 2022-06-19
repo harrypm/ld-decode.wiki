@@ -27,7 +27,7 @@ As the media is decoded to the 4fsc composite standard the resolution potential 
 
 # Current capture chains today look like the following:
 
-## The Hardware Chain
+## [The Hardware Chain](https://github.com/oyvindln/vhs-decode/wiki/004-The-Tap-List)
 
 VCR/VTR Device -> Video/HiFi RAW RF Test Points -> Possibbly an 10-100uf Capasitor -> RF Capture Hardware -> 8-bit or 16-bit Samples -> RF Data File -> Software Chain.
 
