@@ -2,10 +2,12 @@
 
 This may sound all too common but the basic full setup of the software side is all on the readme's it does not take more than an hour to read them all and setup the software its fairly copy-paste.
 
-For the non-linux users, I'm now pushing the use of [Linux Mint](https://linuxmint.com/download.php) witch from a usability and documentation perspective is the same as Ubuntu with better stability and its intented as a fluid as possible windows user switch over environment but if you have an DomesDayDuplicator you don't need to care about Linux past WSL2 or a Virtual Machine and 3-4 commands.
+For non-linux users we are now recommending [Linux Mint](https://www.linuxmint.com/download.php) on or with an 500-2TB SSD either SATA or NVME for users fammiller with windows only here is a [simple install guide](https://www.wikihow.com/Install-Linux-Mint) from a usability and documentation perspective is the same as Ubuntu with better stability and its intented as a fluid as possible windows user switch over environment
+
+(If you have an DomesDayDuplicator you don't need to care about Linux past WSL2 or a Virtual Machine and 3-4 commands for the most part)
 
 ## Linux/WS2 Basic Oprations Guide
-s
+
 A "directory" is simply a folder in the system.
 
 `cd`  To enter into an directory
@@ -14,13 +16,17 @@ A "directory" is simply a folder in the system.
 
 In WSL2 & most linux install use cases open an terminal and paste `cd vhs-decode` is the only non decode software command needed to remmber after setup as this enters into the directory rest is as simple as copy paste edit commands and drag and drop file handling.
 
+## Naming Your Captures
+
+Its recommend to use the [standerdised naming guide](https://docs.google.com/document/d/1MZkBUmwyugljB2uJONPhKLsbcQLz2Q5Glr98EF31XbI/edit?usp=sharing).
+
 # Quick Capture & Process Basics
 
 ## DomesDayDuplicator "DdD" Setup
 
 GUI is simple for the DdD it tells you how long it runs just to make sure it's in 10-bit packed mode.
 
-Capture runtime limit and space/capture time avalible is shown in the GUI application.
+Capture runtime limiting and capture time with storage space available is shown in the GUI application.
 
 [Linux Application](https://github.com/simoninns/DomesdayDuplicator)
 
@@ -30,7 +36,7 @@ Capture runtime limit and space/capture time avalible is shown in the GUI applic
 
 Compressed data output file extension .ldf
 
-Software Control Options:
+### Software Control Options:
 
 40 MHz 16-bit Signed Scaled  Output is .raw
 
@@ -39,35 +45,39 @@ Output is .lds **(Recommended Mode To Use)**
 
 10 Mhz 10-bit Packed Unsigned (4:1) for CD/HIFI capture Output is .cds
 
-Compress Capture Down (replace <capturename> with name you wish to use with your media capture)
+### Compress Capture Down
+
+(replace <capturename> with the name you wish to use with your media capture)
 
 Run `ld-compress <capturename>.lds` in Linux/WSL2 with your .lds file in the vhs-decode directory.
 
 ## CXADC (Stock 28mhz Card)
 
-**Note!** Requires a hardware installation of linux on a desktop or laptop with external PCIE abbilitys.
+**Note!** Requires a hardware installation of Linux on a desktop or laptop with external PCIE abilities.
 
-Follow [CXADC](https://github.com/happycube/cxadc-linux3) & the [CXADC Wiki](https://github.com/happycube/cxadc-linux3/wiki) and install driver after physically installing the CX card.
+Follow [CXADC](https://github.com/happycube/cxadc-linux3) & the [CXADC Wiki](https://github.com/happycube/cxadc-linux3/wiki) and install the driver after physically installing the CX card.
 
-Open terminal inside the CXADC folder, and connect your input.
+Open the terminal inside the CXADC folder, and connect your input.
 
-We recommend [Linux Mint](https://www.linuxmint.com/download.php) on or with an 500-2TB SSD either SATA or NVME for users fammiller with windows only here is a [simple install guide](https://www.wikihow.com/Install-Linux-Mint)
+We recommend [Linux Mint](https://www.linuxmint.com/download.php) on or with an 500-2TB SSD either SATA or NVME for users familiar with windows only here is a [simple install guide](https://www.wikihow.com/Install-Linux-Mint)
 
 Any standard decent office PC from the last 14 years should be powerful enough to capture, decoding will run on anything.
 
-(Windows driver support will hopefully be implmented after [GUI developmet](https://github.com/tandersn/cx_capture_app) is finished)
+(Windows driver support will hopefully be implemented after [GUI developmet](https://github.com/tandersn/cx_capture_app) is finished)
 
 Run through the readme and install all everything.
 
 `timeout 10s cat /dev/cxadc0 |pv > output.raw`
 
-Compress Capture Down (replace <capturename> with name you wish to use with your media capture)
+### Compress Capture Down
+
+(replace <capturename> with name you wish to use with your media capture)
 
 `flac --best --sample-rate=48000 --sign=unsigned --channels=1 --endian=little --bps=8 % --ogg -f <capturename>.u8 -o <capturename>.vhs`
 
 `./leveladj` sets the gain level best to start the tape a few seconds in to set the gain then rewind and begin full capture.
 
-In technicality 16-bit unsigned scaled output is recommended over 8-bit as to make the most of the 10-bit ADC chip for initial captures, however for space saving 20msps 8-bit is an treading standard on the CX cards and works just fine in current practice.
+In technicality, 16-bit unsigned scaled output is recommended over 8-bit as to make the most of the 10-bit ADC chip for initial captures, however for space-saving 20msps 8-bit is a treading standard on the CX cards and works just fine in current practice.
 
 17.9 MHz 16-bit - Stock Card
 
@@ -86,7 +96,7 @@ In technicality 16-bit unsigned scaled output is recommended over 8-bit as to ma
 Stock install location in Windows File Explorer:
 `\\wsl$\Ubuntu-20.04\home\your user name here\vhs-decode`
 
-Move data into directory or capture into the directory
+Move data into the directory or capture it into the directory
 
 Open your WSL2 terminal example Ubuntu 20.04
 
@@ -110,29 +120,29 @@ Quickly Export to Video
 
 `gen_chroma_vid.sh YourTapeName`
 
-Resulting output is:
+The resulting output is:
 
 YourTapeName.mkv
 
 ## Fine Adjustments
 
-With VCR's assuming no major issues you have 2 main controls physical tape guides and digital tracking IC the tracking is normally manipulatable via knob on a pro deck and channel up/down on prosumer deck front's, or via remote if you have the remote, however, if its physical guides not aligned you will need to ajust them untill the tape plays within spec.
+With VCRs assuming no major issues you have 2 main controls physical tape guides and digital tracking IC the tracking is normally manipulatable via a knob on a pro deck and channel up/down on prosumer deck front's, or via remote if you have the remote, however, if its physical guides not aligned you will need to adjust them until the tape plays within spec.
 
-An CRT is generally recommended as you can view tapes directly without any need for any digital processing/stabilisation however this is a manual observation method and consumer CRTs with underscan modes are an recommended minium as most consumer units have cropped edges/bottom head switch area of the video so Sony/JVC PVM/BVM style monitors with there horizontal/vertical shift and underscan modes are preferable, but any old later Sony Trinitron for example should work.
+A CRT is generally recommended as you can view tapes directly without any need for any digital processing/stabilisation however this is a manual observation method and consumer CRTs with underscan modes are a recommended minimum as most consumer units have cropped edges/bottom head switch area of the video so Sony/JVC PVM/BVM style monitors with there horizontal/vertical shift and underscan modes are preferable, but any old later Sony Trinitron, for example, should work.
 
 ## Reference Captures
 
-**Note!:** With an 10-100uf capacitor in-line you should be-able to capture RF and conventional normal baseband i.e CVBS output at the same time.
+**Note!:** With a 10-100uf capacitor in-line you should be able to capture RF and conventional normal baseband i.e CVBS output at the same time.
 
-Having a conventual capture for reference is very useful to understand the state of a tape and possible errors like tracking, so an one-run capture is better than staring into a CRT/Monitor over and over as well, if you don't have an integrated TBC then you may want to acquire a Panasonic DMR-ES10 or ES15 to act as one on external link passthrough mode (if no remote press eject then external link up/down) you can have a complete setup for around 50USD or less.
+Having a conventual capture for reference is very useful to understand the state of a tape and possible errors like tracking, so a one-run capture is better than staring into a CRT/Monitor over and over as well, if you don't have an integrated TBC then you may want to acquire a Panasonic DMR-ES10 or ES15 to act as one on external link passthrough mode (if no remote press eject then external link up/down) you can have a complete setup for around 50USD or less.
 
-When the term "tap point" is used think signal output connection point, an cable soldered at a test point or signal path point using cable like RG178 or RG316 to an BNC or SMA connector, or simply an BNC hook probe.
+When the term "tap point" is used think signal output connection point, a cable soldered at a test point or signal path point using a cable like RG178 or RG316 to a BNC or SMA connector, or simply a BNC hook probe.
 
-The **middle wire is signal** and the **outer wrapping wire is ground** coax is much loved as it provides basic RF shielding and is not only cheep but universally avalible world wide.
+The **middle wire is signal** and the **outer wrapping wire is ground** coax is much loved as it provides basic RF shielding and is not only cheep but universally available worldwide.
 
 ## RF Tap points
 
-On most VCRS you have these points next to each other or by the conventional video outputs if you so wish you only need video but while your there its worth installing a couple more BNC or SMA pigtails to signal points and the common ground point.
+On most VCRs you have these points next to each other or by the conventional video outputs if you so wish you only need video, but if you're going to modify your consumer/prosumer VCR its worth installing a couple more BNC or SMA pigtails to signal points and the common ground point.
 
 Test points normally will be called the following:
 
@@ -140,7 +150,7 @@ Test points normally will be called the following:
 
 `RF-Out, A-RF, HIFI RF` - Audio RF
 
-Dont forget about **Ground** - There is normally always a common ground point nearby or ground-shield that can be soldered to as a ground all RF needs an return path proper grounding matters!
+Dont forget about **Ground** - There is normally always a common ground point nearby or ground shield that can be soldered to as a ground all RF needs a return path proper grounding matters!
 
 # Storage Solutions!
 
@@ -152,20 +162,30 @@ WD (Western Digital) make EasyStores/Elements lines
 
 Seagate makes Desktop/Backup lines
 
-These are great mass storage drives, however do not use the included USB caddy and you may need simple Molex to sata adapter due to power pinning standards used on the drives to use on desktops, USB caddys is not preferred for mass storage neither is keeping it some ware it can be physically knocked common sense and keeping critical equipment off USB is hand in hand as USB bus data is a shared system ware as sata to sata is direct and unaffected, however if using USB dont use the included adapter as that makes the drive crippled in terms of being able to use it in a desktop it after the fact without copying or deleting all the data off.
+Great Drives, But Terrible Caddy USB Adapters! 
 
-There is a ["shucking"](https://www.ifixit.com/Guide/How+to+Shuck+a+WD+Elements+External+Hard+Drive/137646) community around these drives due to the low cost per gigbyte new 14TB+ units should be server grade drives as some 8TB drives are now lower grade on the WD side
+It's highly recommended to not use the included adapter as these use a real-time encryption chip so if that board fails the drive is crippled this also means you can't just plug it into a standard computer or use any genetic adapter so we advise you to put the drive in a PC/NAS or use your own USB 3.0 adapter to prevent such issues.
 
-#### Cloud Services That are cost effective per month
+There is a ["shucking"](https://www.ifixit.com/Guide/How+to+Shuck+a+WD+Elements+External+Hard+Drive/137646) community around these drives due to the low cost per gigabyte new 14TB+ units should be server-grade drives as some 8TB drives are now lower grade on the WD side
+
+#### Cloud Services That are cost-effective per month
 
 [Google Workspace Business Standard](https://workspace.google.com/pricing.html) (*Using Shared Drives Only*) *10USD/m
 
 [Backblase](https://www.backblaze.com/cloud-backup.html) Personal Backup Plan *7USD/m
 
-However for samples & testing's feel free to store them on the [Public Shared Drive](https://drive.google.com/drive/folders/1lzQWdFFfVclEQUDbuwngro0MCusOgPM6?usp=sharing) please be sure to read and use the [Submission Guidelines Naming System](https://docs.google.com/document/d/1MZkBUmwyugljB2uJONPhKLsbcQLz2Q5Glr98EF31XbI/edit?usp=sharing).
+However, for testing and examples or issues you encounter feel free to store them on the [Public Shared Drive](https://drive.google.com/drive/folders/1lzQWdFFfVclEQUDbuwngro0MCusOgPM6?usp=sharing) please be sure to read and use the [Submission Guidelines Naming System](https://docs.google.com/document/d/1MZkBUmwyugljB2uJONPhKLsbcQLz2Q5Glr98EF31XbI/edit?usp=sharing).
+
+## Creating Archives and Preservation
+
+Currently, we only have M-Disk as a solid archive format i.e not affected by humidity/thermals/radiation and magnetic forces if stored in a crush-proof environment these disks will last like factory stamped non-dye disks decades if not 1000 years as it says on the box due to non-organic hard burned-in layers and modern adhesives and plastics.
+
+Practically all modern DVD/BluRay reader/writer & players support this format if stored as normal video but for RF data it will only be readable with a reader on a PC/Mac.
+
+Amazon US has a constant supply at a reasonable cost [Link](https://www.amazon.com/gp/product/B017H13DFS/) at 10.26USD per 100GB disk.
 
 # Refrance Diagrams
 
-Note open image in another tab or download it to view full scale in case of viewing issues.
+**Note!** open the image in another tab or download it to view full scale in case of viewing issues.
 
-![](https://github.com/oyvindln/vhs-decode/wiki/assets/images/graphics/VHS-Decode-Diagram-Set-Basics-2022.05.19.png)
+![](https://github.com/oyvindln/vhs-decode/wiki/assets/images/graphics/VHS-Decode-Diagram-Set-Basics-2022.05.11.png)
