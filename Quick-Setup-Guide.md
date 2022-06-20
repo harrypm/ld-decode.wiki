@@ -79,17 +79,17 @@ Run through the readme and install all everything.
 
 In technicality, 16-bit unsigned scaled output is recommended over 8-bit as to make the most of the 10-bit ADC chip for initial captures, however for space-saving 20msps 8-bit is a treading standard on the CX cards and works just fine in current practice.
 
-17.9 MHz 16-bit - Stock Card
-
-`sudo echo 2 >/sys/module/cxadc/parameters/tenxfsc`
-
-`sudo echo 1 >/sys/module/cxadc/parameters/tenbit`
-
 20 Mhz 8-bit - Stock Card
 
 `sudo echo 20 >/sys/module/cxadc/parameters/tenxfsc`
 
 `sudo echo 0 >/sys/module/cxadc/parameters/tenbit`
+
+17.9 MHz 16-bit - Stock Card
+
+`sudo echo 2 >/sys/module/cxadc/parameters/tenxfsc`
+
+`sudo echo 1 >/sys/module/cxadc/parameters/tenbit`
 
 # Quick WSL2 Use
 
