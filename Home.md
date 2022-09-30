@@ -29,13 +29,13 @@ As the media is decoded to the 4fsc composite standard the resolution potential 
 
 ## [The Hardware Chain](https://github.com/oyvindln/vhs-decode/wiki/004-The-Tap-List)
 
-VCR/VTR Device -> Video/HiFi RAW RF Test Points -> Possibbly an 10-100uf Capasitor -> RF Capture Hardware -> 8-bit or 16-bit Samples -> RF Data File -> Software Chain.
+VCR/VTR/Camcorder -> Video/HiFi RAW RF Test Points -> Possibbly an 10-100uf Capasitor -> RF Capture Hardware -> 8-bit or 16-bit Samples -> RF Data File -> Software Chain.
 
 ## The Software Chain
 
-Video RF Data File -> FLAC Compression (Archive) -> Demodulation & Time Base Correction -> TBC File -> Dropout Correction -> Metadata Export -> Video Generation -> De-interlacing Yes/No? -> 10-bit 4:2:2 FFV1 100-130mbps digital video file.
+Video RF Data File -> FLAC Compression (Archive) -> VHS-Decode Demodulation & Time Base Correction -> TBC File -> Dropout Correction -> Metadata Export -> Video Generation -> De-interlacing Yes/No? -> 10-bit 4:2:2 FFV1 80~130mbps digital video file.
 
-Audio RF Data File -> GNU Radio -> Demodulation -> Standard 16bit 192khz uncompressed WAV audio file.
+Audio RF Data File -> HiFi Decode -> Demodulation & Noise Reduction -> Software selectible output 24bit 192khz FLAC or WAV standard file.
 
 ## [Current State & Future](Current-Development-State)
 
