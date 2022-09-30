@@ -12,23 +12,36 @@ ld-compress <filename>.lds
 
 This script will write a .ldf compressed version of the .lds file to the directory it's called from.
 
+### Enabling GPU acceleration for ld-compress
+
+ld-compress also supports GPU acceleration via [FlaLDF](https://github.com/TokugawaHeavyIndustries/FlaLDF).  This requires an OpenCL compatible GPU and installation of FlaLDF.
+
+[Download FlaLDF](https://github.com/TokugawaHeavyIndustries/FlaLDF/releases/latest).  Linux users, install using the .deb.  If you're on Mac, add FlaLDF to your PATH.
+
+To compress an .lds file with GPU acceleration, use:
+
+```
+ld-compress -a <filename>.lds
+```
+Flaccl does not presently support ogg file containers, so the the output will be with the file extension of .flac.ldf to distinguish from traditionally compressed captures.
+
+
 The full list of command line options is as follows:
 
 ```
-Usage: /usr/local/bin/ld-compress [-c] [-u] [-v] [-p] [-h] [-l <1-12>] [-g] file(s)
+Usage: /usr/local/bin/ld-compress [-c] [-a] [-u] [-v] [-p] [-h] [-l <1-12>] [-g] file(s)
 
 Modes:
 -c Compress (default): Takes one or more .lds files and compresses them to .ldf files in the current directory.
 -u Uncompress: Takes one or more .ldf/.raw.oga files and uncompresses them to .lds files in the current directory.
+-a GPU Acceleration.  Uses OpenCL or CUDA to accelerate encoding. See https://github.com/happycube/ld-decode/wiki/ld-decode-utilities
 -v Verify: Returns md5 checksums of the given .ldf/.raw.oga files and their contained .lds files for verification purposes.
-
 Options
 -p Progress: displays progress bars - requires pv to be installed.
 -h Help: This dialog.
--l Compression level 1 - 12. Default is 11. 6 is recommended for faster but fair compression.
+-l Compression level 1 - 12 (1 - 11 for GPU encoding). Default is 11 (10 for GPU). 6 is recommended for faster but fair compression.
 -g Use .raw.oga extension instead of .ldf when compressing.
 ```
-
 # ld-ldf-reader
 
 ld-ldf-reader is a streaming decompressor for .ldf files that can jump to a specific location in the file.  It is very lightly modified ffmpeg library sample code and is mostly used by ld-decode to support seamless seeking inside .ldf files, therefore it only outputs via standard output.
